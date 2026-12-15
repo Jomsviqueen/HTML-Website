@@ -1,21 +1,35 @@
 <!DOCTYPE html>
 <html>
 <head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
+* {
+	box-sizing: border-box;
+}
 body {
-	margin-top: -15px;
+	margin: 0;
+	padding: 0 20px 60px 20px;
 	background: #f8f8f8;
 	color: #776B77;
 	letter-spacing: 0.5px;
 	word-spacing: 1px;
 }
+h6 {
+	font-size: 150px;
+	margin: 20px 0 -40px 0;
+	text-align: center;
+	background: #F8F8F8;
+	font-family: century gothic, sans-serif;
+	color: #A19AA1;
+	line-height: 1.05;
+}
 #ok {
-	width: 700px;
-	margin: auto;
-	line-height: 175%;
-	font-size: 12px;
-	font-family: century gothic;
-	margin-top: 100px;
+	width: 90%;
+	max-width: 1100px;
+	margin: 80px auto 0 auto;
+	line-height: 180%;
+	font-size: 14px;
+	font-family: century gothic, sans-serif;
 	padding: 0 20px;
 }
 #triangle {
@@ -29,101 +43,55 @@ body {
 #bigtri {
 	width: 0;
 	height: 0;
-	border-bottom: 200px solid #D9D0C9;
-	border-left: 200px solid transparent;
-	margin-top: -180px;
-	margin-bottom: 100px;
-	margin-left: 520px;
+	border-bottom: 180px solid #D9D0C9;
+	border-left: 180px solid transparent;
+	margin-top: -150px;
+	margin-bottom: 80px;
+	margin-left: auto;
+	margin-right: -20px;
 }
 #boxtri {
 	width: 0;
 	height: 0;
 	border-top: 30px solid #F8F8F8;
 	border-right: 30px solid transparent;
-	margin-left: -15px;
-	margin-top: -15px;
-	margin-bottom: -15px;
+	margin-left: -25px;
+	margin-top: -25px;
+	margin-bottom: -10px;
 }
 #stretch, #scroll {
-	width: 600px;
-	margin: auto;
+	width: 100%;
+	margin: 20px auto;
 	border: 1px solid #D9D0C9;
-	padding: 15px;
+	padding: 25px;
 	background: #D9D0C9;
-	font-family: arial;
+	font-family: arial, sans-serif;
 }
 #scroll {
 	height: 300px;
 	overflow: auto;
 }
+.section-block {
+	overflow: hidden;
+	margin-bottom: 20px;
+}
 h1 {
 	padding-left: 25px;
 	letter-spacing: 3px;
-	font-family: arial;
+	font-family: arial, sans-serif;
 	font-size: 24px;
 	color: #A19AA1;
 }
 h2 {
 	font-size: 10px;
 	text-transform: uppercase;
-	font-weight: normal;
+font-weight: normal;
 	padding-left: 50px;
 	line-height: 100%;
 	margin-top: -12px;
 	letter-spacing: 5px;
 	color: #AA9E94;
-}
-#ntri {
-	height: 0;
-	width: 0;
-	border-bottom: 10px solid #D9D0C9;
-	border-left: 10px solid transparent;
-	display: inline-block;
-	margin-left: -15px;
-	margin-right: 30px;
-	margin-bottom: -4px;
-	z-index: 14;
-}
-h6 {
-	font-size: 150px;
-	margin: 20px 0 -50px 0;
-	text-align: center;
-	background: #F8F8F8;
-	font-family: century gothic;
-	color: #A19AA1;
-}
-.sf {
-	font: 9px arial;
-	color: #aaa;
-}
-.sf a {
-	text-decoration: none;
-	font-family: century gothic;
-}
-td {
-	padding: 10px;
-	vertical-align: top;
-}
-tr {
-	background: #fff;
-}
-tr.k {
-	background: 0;
-}
-#scroll i, #stretch i {
-	color: #f8f8f8;
-}
-#scroll b, #stretch b {
-	color: #C4A893;
-}
-#scroll em, #stretch em {
-	font-style: normal;
-	color: #BF8B67;
-	letter-spacing: 1px;
-}
-#scroll a, #stretch a {
-	color: #f8f8f8;
-	text-transform: uppercase;
+	margin-bottom: 20px;
 }
 i {
 	color: #BF8B67;
@@ -136,30 +104,31 @@ em {
 	color: #BF8B67;
 	letter-spacing: 1px;
 }
-#ok a {
-	color: #C4A893;
-	text-transform: uppercase;
+#scroll i, #stretch i {
+	color: #f8f8f8;
 }
-#ok a:hover {
-	text-decoration: none;
+#scroll b, #stretch b {
+	color: #C4A893;
+}
+#scroll em, #stretch em {
+	font-style: normal;
+	color: #BF8B67;
+	letter-spacing: 1px;
 }
 .fox-right {
 	float: right !important;
-	width: 250px !important;
-	max-width: 100% !important;
-	height: 140px !important;
+	width: 280px !important;
+	height: 165px !important;
 	object-fit: cover !important;
-	margin-left: 15px !important;
+	margin-left: 20px !important;
 	margin-bottom: 10px !important;
 }
-
 .fox-left {
 	float: left !important;
-	width: 250px !important;
-	max-width: 100% !important;
-	height: 140px !important;
+	width: 280px !important;
+	height: 165px !important;
 	object-fit: cover !important;
-	margin-right: 15px !important;
+	margin-right: 20px !important;
 	margin-bottom: 10px !important;
 }
 </style>
@@ -169,27 +138,36 @@ em {
 <h6 style="position: relative; z-index: 20;">Spirit of the North 2</h6>
 
 <div id="ok">
-<div id="triangle"></div><h1>In a world devoid of humans, it is up to a fox to restore peace and order to the world.</h1>
-<h2>What lies ahead of your journey?</h2>
+  <div id="triangle"></div>
+  <h1>In a world devoid of humans, it is up to a fox to restore peace and order to the world.</h1>
+  <h2>What lies ahead of your journey?</h2>
 
-<div id="stretch"><div id="boxtri"></div><p>A game masterfully produced from <b>Infuse Studio</b> brings <i>Spirit of the Noth 2</i> second of its title, but worry not, <em>the stories between the two games are entirely different</em>, so you do not have to have played the first title to understand or appreciate its successor. A fictional land based on Icelandic landscapes and Nordic and Finnish folklore. The developers used real foxes to model their character to give the most realistic experience about what it could be like to be a fox. This was managed through a partnership with SaveAFox Rescue. Due to unfortunate circumstances, the rescue lost its founder, Mikayla Raines, to severe mental health distress. Infuse Studio honors her memory through in-game tributes and donates all proceeds from their DLC sales to the nonprofit organization.</p></div>
+  <div id="stretch">
+    <div id="boxtri"></div>
+    <p>A game masterfully produced from <b>Infuse Studio</b> brings <i>Spirit of the North 2</i> second of its title, but worry not, <em>the stories between the two games are entirely different</em>, so you do not have to have played the first title to understand or appreciate its successor. A fictional land based on Icelandic landscapes and Nordic and Finnish folklore. The developers used real foxes to model their character to give the most realistic experience about what it could be like to be a fox. This was managed through a partnership with SaveAFox Rescue. Due to unfortunate circumstances, the rescue lost its founder, Mikayla Raines, to severe mental health distress. Infuse Studio honors her memory through in-game tributes and donates all proceeds from their DLC sales to the nonprofit organization.</p>
+  </div>
 
-<br><h1>What does your journey have in store?</h1>
-<h2>How do you save the world?</h2>
+  <br>
+  <div class="section-block">
+    <h1>What does your journey have in store?</h1>
+    <h2>How do you save the world?</h2>
 
-<img src="https://miro.medium.com/v2/resize:fit:1200/1*xqo3IcKs7vxQdMWIWXGsWw.png" class="fox-right" width="250" align="right" alt="Spirit of the North 2 fox and raven" style="float: right; width: 250px; height: auto; margin-left: 15px; margin-bottom: 10px;">
+    <img src="https://medium.com" class="fox-right" width="280" height="165" align="right" alt="Spirit of the North 2 fox and raven">
 
-<p>Your adventure lies within a land devoid of humans. Ancient texts spread across your journey tell the story of the land that once was and how this land came to be. Your first encounter is a raven and while exploring around with this new friend, you find a staff that was once wielded by a powerful shaman. However, completely by accident this staff is returned to the shaman’s cell where they were left to atone for the crimes in the past life. As the shamans body reanimates, their magical powers are restored and in turn a great evil is placed upon the lands. Now waves of crimson miasma stretches across the sky. It is up to your fox to undue their mistake and restore order by cleansing the lands abolishing the evil constraints placed on each land’s guardians. Trek stormy hills, snowy mountains, and desolate forests. Solve the puzzles ahead and obtain blessings of your own to enhance your capabilities.</p>
-<div id="bigtri"></div>
+    <p>Your adventure lies within a land devoid of humans. Ancient texts spread across your journey tell the story of the land that once was and how this land came to be. Your first encounter is a raven and while exploring around with this new friend, you find a staff that was once wielded by a powerful shaman. However, completely by accident this staff is returned to the shaman’s cell where they were left to atone for the crimes in the past life. As the shamans body reanimates, their magical powers are restored and in turn a great evil is placed upon the lands. Now waves of crimson miasma stretches across the sky. It is up to your fox to undue their mistake and restore order by cleansing the lands abolishing the evil constraints placed on each land’s guardians. Trek stormy hills, snowy mountains, and desolate forests. Solve the puzzles ahead and obtain blessings of your own to enhance your capabilities.</p>
+  </div>
+  <div id="bigtri"></div>
 
-<div id="triangle"></div>
-<h1>Why choose Spirit of the North 2?</h1>
-<h2>I simply fell in love with it.</h2>
-	
-<img src="https://i.ytimg.com/vi/KyFeVN0XOpQ/maxresdefault.jpg" class="fox-left" width="250" align="left" alt="Spirit of the North 2 animals" style="float: left; width: 250px; height: auto; margin-right: 15px; margin-bottom: 10px;">
-	
-<p>As someone who adores animals and enjoys gaming, I am always looking for opportunities to play as animal characters. From a sugar glider in AWAY: The Survival Series, a hermit crab from Another Crab’s Treasure, a shark in Maneater, a cat in Little Kitty Big City and Stray, and so many other titles with their respective animals are all games I gravitate towards. I played Spirit of the North and concluded the game to strictly be platforming and puzzles which I didn’t mind, but as straight forward as the game was, there were still frustrating moments of confusion on my part. But Spirit of the North 2 felt special. There were still puzzles, but so much more was added to the experience. Spirit of the North 2 enhanced all the experiences from the original title with their new story, more open-world exploration, and encounters with the guardians. There were now boss fights, new abilities, and although the games lack any spoken narrative, the music was somber and relaxing while the sound effects were crisp and realistic. Foxes might not be my favorite animal, but this game certainly changed my perspective on them and had me interested to look more into them. I highly recommend this game if you’re looking for something off the beaten path to those of intense battles, stressful gun accuracy, or mundane tasks, then this game can give you the opportunity to clear your mind, take things at your own pace, and relax to enjoy the world around you. Virtually, of course.</p>
-<div id="bigtri"></div>
+  <div class="section-block">
+    <div id="triangle"></div>
+    <h1>Why choose Spirit of the North 2?</h1>
+    <h2>I simply fell in love with it.</h2>
+    
+    <img src="https://ytimg.com" class="fox-left" width="280" height="165" align="left" alt="Spirit of the North 2 animals">
+    
+    <p>As someone who adores animals and enjoys gaming, I am always looking for opportunities to play as animal characters. From a sugar glider in AWAY: The Survival Series, a hermit crab from Another Crab’s Treasure, a shark in Maneater, a cat in Little Kitty Big City and Stray, and so many other titles with their respective animals are all games I gravitate towards. I played Spirit of the North and concluded the game to strictly be platforming and puzzles which I didn’t mind, but as straight forward as the game was, there were still frustrating moments of confusion on my part. But Spirit of the North 2 felt special. There were still puzzles, but so much more was added to the experience. Spirit of the North 2 enhanced all the experiences from the original title with their new story, more open-world exploration, and encounters with the guardians. There were now boss fights, new abilities, and although the games lack any spoken narrative, the music was somber and relaxing while the sound effects were crisp and realistic. Foxes might not be my favorite animal, but this game certainly changed my perspective on them and had me interested to look more into them. I highly recommend this game if you’re looking for something off the beaten path to those of intense battles, stressful gun accuracy, or mundane tasks, then this game can give you the opportunity to clear your mind, take things at your own pace, and relax to enjoy the world around you. Virtually, of course.</p>
+  </div>
+  <div id="bigtri"></div>
 
 </div>
 </body>
