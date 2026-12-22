@@ -33,7 +33,7 @@ h6 {
 }
 #ok {
 	width: 94%;
-	margin: 260px auto 0 auto
+	margin: 260px auto 0 auto;
 	line-height: 180%;
 	font-size: 14px;
 	font-family: century gothic, sans-serif;
@@ -72,9 +72,9 @@ h6 {
 	border: 1px solid rgba(140, 232, 240, 0.45);
 	padding: 25px;
 	background-color: rgba(18, 25, 33, 0.55);
-	backdrop-filter: blur(3px);
+	backdrop-filter: blur(1.75px);
 	font-family: arial, sans-serif;
-	color: #F1F5F9;
+	color: #FFFFFF;
 }
 #scroll {
 	height: 300px;
@@ -95,7 +95,7 @@ h1 {
 h2 {
 	font-size: 10px;
 	text-transform: uppercase;
-font-weight: normal;
+	font-weight: normal;
 	padding-left: 50px;
 	line-height: 100%;
 	margin-top: -12px;
@@ -104,27 +104,17 @@ font-weight: normal;
 	text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9);
 	margin-bottom: 20px;
 }
-	.content-box {
+.content-box, .content-box-last {
 	width: 100%;
 	margin: 20px auto;
 	border: 1px solid rgba(140, 232, 240, 0.45);
 	padding: 25px;
 	background-color: rgba(18, 25, 33, 0.55);
-	backdrop-filter: blur(3px);
+	backdrop-filter: blur(1.75px);
 	font-family: arial, sans-serif;
-	color: #F1F5F9;
+	color: #FFFFFF;
 }
-	.content-box-last {
-	width: 100%;
-	margin: 20px auto;
-	border: 1px solid rgba(140, 232, 240, 0.45);
-	padding: 25px;
-	background-color: rgba(18, 25, 33, 0.55);
-	backdrop-filter: blur(3px);
-	font-family: arial, sans-serif;
-	color: #F1F5F9;
-}
-	#stretch p, #scroll p, .content-box p {
+#stretch p, #scroll p, .content-box p, .content-box-last p {
 	text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
 }
 b, #scroll b, #stretch b {
@@ -154,6 +144,36 @@ em, #scroll em, #stretch em {
 	margin-right: 20px !important;
 	margin-bottom: 10px !important;
 }
+	
+.media-grid {
+	display: flex;
+	gap: 20px;
+	margin-top: 20px;
+}
+.media-grid iframe,
+.media-grid video {
+	width: 50%;
+	height: 350px;
+	border: 1px solid rgba(140, 232, 240, 0.35);
+	object-fit: cover;
+}
+.audio-box {
+	margin-top: 20px;
+	padding: 15px;
+	background: rgba(12, 18, 24, 0.75);
+	border: 1px solid rgba(140, 232, 240, 0.35);
+}
+.audio-box p {
+	margin: 0 0 10px 0;
+	font-size: 13px;
+	letter-spacing: 1px;
+	color: #8CE8F0;
+	text-transform: uppercase;
+}
+audio {
+	width: 100%;
+	height: 40px;
+}
 </style>
 </head>
 <body>
@@ -175,13 +195,7 @@ em, #scroll em, #stretch em {
     <h1>What does your journey have in store?</h1>
     <h2>How do you save the world?</h2>
 
-    <iframe class="fox-right" 
-  src="https://youtu.be/LQmG-zo5Bjk?si=qmSyHKKZjbhIj01e" 
-  title="Spirit of the North 2 Video" 
-  frameborder="0" 
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-  allowfullscreen>
-</iframe>
+	<img src="https://cdn1.epicgames.com/spt-assets/08f37eb7e9bb4c3ca4998b44988a0fd6/spirit-of-the-north-2-129x3.jpg?resize=1&w=1280&h=720&quality=medium" class="fox-right" width="280" height="165" align="left" alt="Spirit of the North 2 Screenshot">
 	  
     <p>Your adventure lies within a land devoid of humans. Ancient texts spread across your journey tell the story of the land that once was and how this land came to be. Your first encounter is a raven and while exploring around with this new friend, you find a staff that was once wielded by a powerful shaman. However, completely by accident this staff is returned to the shaman’s cell where they were left to atone for the crimes in the past life. As the shamans body reanimates, their magical powers are restored and in turn a great evil is placed upon the lands. Now waves of crimson miasma stretches across the sky. It is up to your fox to undue their mistake and restore order by cleansing the lands abolishing the evil constraints placed on each land’s guardians. Trek stormy hills, snowy mountains, and desolate forests. Solve the puzzles ahead and obtain blessings of your own to enhance your capabilities.</p>
   </div>
@@ -198,6 +212,44 @@ em, #scroll em, #stretch em {
   </div>
   <div id="bigtri"></div>
 
+  <div class="section-block content-box">
+    <div id="triangle"></div>
+    <h1>Explore the Sights &amp; Sounds</h1>
+    <h2>Trailers, gameplay, and soundtrack</h2>
+
+    <p>The making of <i>Spirit of the North 2</i> and collaboration with <b>SaveAFox</b> through its official videos.</p>
+
+    <div class="media-grid">
+    
+      <iframe 
+        src="https://youtu.be/LQmG-zo5Bjk?si=qmSyHKKZjbhIj01e" 
+        title="Making of Spirit of the North 2" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+
+      <iframe 
+        src="hhttps://youtu.be/OTuWi4V9j9I?si=KLbC31oF9TmAwunG" 
+        title="Spirit of the North 2 DLC: SaveAFox" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="audio-box">
+      <p>Featured Soundtrack Track</p>
+      <audio controls>
+        <!-- Replace with your actual .mp3 file name or link -->
+        <source src="your-audio-file.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+  </div>
+  <div id="bigtri"></div>
+
 </div>
 </body>
 </html>
+
